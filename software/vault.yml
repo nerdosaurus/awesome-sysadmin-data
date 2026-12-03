@@ -13,9 +13,9 @@ platforms:
 - rpm
 tags:
 - Secrets Management
-stargazers_count: 36582
+stargazers_count: 36586
 archived: false
-updated_at: '2026-12-01'
+updated_at: '2026-12-02'
 current_release:
   tag: v2.2.2
   published_at: '2026-11-12'
