@@ -13,9 +13,9 @@ platforms:
 tags:
 - Network Security Monitoring
 - Router
-stargazers_count: 1718
+stargazers_count: 1719
 archived: false
-updated_at: '2026-12-02'
+updated_at: '2026-12-03'
 current_release:
   tag: v15.2.0
   published_at: '2026-08-24'
