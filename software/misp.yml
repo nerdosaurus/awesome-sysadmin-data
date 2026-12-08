@@ -13,9 +13,9 @@ platforms:
 tags:
 - Threat Intelligence
 - Incident Response
-stargazers_count: 6755
+stargazers_count: 6756
 archived: false
-updated_at: '2026-12-07'
+updated_at: '2026-12-08'
 current_release:
   tag: v2.5.54
   published_at: '2026-12-07'

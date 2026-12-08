@@ -11,9 +11,9 @@ platforms:
 - Go
 tags:
 - WAF
-stargazers_count: 4085
+stargazers_count: 4089
 archived: false
-updated_at: '2026-12-07'
+updated_at: '2026-12-08'
 current_release:
   tag: v3.8.1
   published_at: '2026-10-02'

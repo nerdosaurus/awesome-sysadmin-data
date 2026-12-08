@@ -11,9 +11,9 @@ platforms:
 - PHP
 tags:
 - Secrets Management
-stargazers_count: 6267
+stargazers_count: 6268
 archived: false
-updated_at: '2026-12-04'
+updated_at: '2026-12-07'
 current_release:
   tag: v5.18.0
   published_at: '2026-11-12'
