@@ -12,9 +12,9 @@ platforms:
 - deb
 tags:
 - Malware Analysis
-stargazers_count: 3732
+stargazers_count: 3735
 archived: false
-updated_at: '2026-12-08'
+updated_at: '2026-12-09'
 commit_history:
   2025-07: 32
   2025-08: 41
