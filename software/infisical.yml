@@ -10,9 +10,9 @@ platforms:
 - Nodejs
 tags:
 - Secrets Management
-stargazers_count: 33480
+stargazers_count: 33615
 archived: false
-updated_at: '2026-12-09'
+updated_at: '2026-12-10'
 current_release:
   tag: v0.167.23
   published_at: '2026-12-04'

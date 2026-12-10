@@ -12,12 +12,12 @@ platforms:
 tags:
 - SIEM
 - Network Security Monitoring
-stargazers_count: 5048
+stargazers_count: 5052
 archived: false
 updated_at: '2026-12-09'
 current_release:
-  tag: 3.4.0-20261102
-  published_at: '2026-11-02'
+  tag: 3.5.0-20261208
+  published_at: '2026-12-09'
 commit_history:
   2025-06: 43
   2025-07: 112
