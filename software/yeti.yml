@@ -10,12 +10,12 @@ platforms:
 - Python
 tags:
 - Threat Intelligence
-stargazers_count: 2056
+stargazers_count: 2057
 archived: false
-updated_at: '2026-12-07'
+updated_at: '2026-12-10'
 current_release:
-  tag: 2.13.1
-  published_at: '2026-11-21'
+  tag: 2.14.0
+  published_at: '2026-12-10'
 commit_history:
   2025-06: 1
   2025-07: 2
