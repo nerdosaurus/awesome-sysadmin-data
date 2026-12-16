@@ -13,12 +13,12 @@ platforms:
 tags:
 - Secrets Management
 - Identity Management
-stargazers_count: 9153
+stargazers_count: 9154
 archived: false
-updated_at: '2026-12-15'
+updated_at: '2026-12-16'
 current_release:
-  tag: v0.30.2
-  published_at: '2026-03-23'
+  tag: v0.31.0
+  published_at: '2026-12-16'
 commit_history:
   2025-07: 15
   2025-08: 22
