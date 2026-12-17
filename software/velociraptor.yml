@@ -14,12 +14,12 @@ platforms:
 tags:
 - Endpoint Security
 - Incident Response
-stargazers_count: 4622
+stargazers_count: 4624
 archived: false
-updated_at: '2026-12-16'
+updated_at: '2026-12-17'
 current_release:
-  tag: v0.77.4
-  published_at: '2026-11-23'
+  tag: v0.77.5
+  published_at: '2026-12-17'
 commit_history:
   2025-07: 20
   2025-08: 28
