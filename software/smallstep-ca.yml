@@ -13,9 +13,9 @@ platforms:
 tags:
 - Secrets Management
 - Identity Management
-stargazers_count: 9154
+stargazers_count: 9161
 archived: false
-updated_at: '2026-12-16'
+updated_at: '2026-12-17'
 current_release:
   tag: v0.31.0
   published_at: '2026-12-16'
