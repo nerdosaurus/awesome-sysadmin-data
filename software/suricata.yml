@@ -13,9 +13,9 @@ platforms:
 tags:
 - IDS / IPS
 - Network Security Monitoring
-stargazers_count: 7038
+stargazers_count: 7039
 archived: false
-updated_at: '2026-12-17'
+updated_at: '2026-12-19'
 current_release:
   tag: suricata-8.0.9
   published_at: '2026-12-15'

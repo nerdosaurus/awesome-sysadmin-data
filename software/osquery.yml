@@ -13,9 +13,9 @@ platforms:
 tags:
 - Endpoint Security
 - Monitoring & Status Pages
-stargazers_count: 23886
+stargazers_count: 23885
 archived: false
-updated_at: '2026-12-17'
+updated_at: '2026-12-18'
 current_release:
   tag: 5.24.1
   published_at: '2026-10-29'
