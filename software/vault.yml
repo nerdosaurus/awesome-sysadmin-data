@@ -13,12 +13,12 @@ platforms:
 - rpm
 tags:
 - Secrets Management
-stargazers_count: 36651
+stargazers_count: 36682
 archived: false
-updated_at: '2026-12-08'
+updated_at: '2026-12-21'
 current_release:
-  tag: v2.2.2
-  published_at: '2026-11-12'
+  tag: v2.2.3
+  published_at: '2026-12-21'
 commit_history:
   2025-07: 125
   2025-08: 238
