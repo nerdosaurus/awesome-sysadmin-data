@@ -11,9 +11,9 @@ platforms:
 - deb
 tags:
 - Vulnerability Management
-stargazers_count: 5031
+stargazers_count: 5032
 archived: false
-updated_at: '2026-12-21'
+updated_at: '2026-12-22'
 current_release:
-  tag: v23.54.1
-  published_at: '2026-12-21'
+  tag: v23.54.2
+  published_at: '2026-12-22'
