@@ -15,10 +15,10 @@ tags:
 - Threat Intelligence
 stargazers_count: 1660
 archived: false
-updated_at: '2026-12-18'
+updated_at: '2026-12-23'
 current_release:
-  tag: 4.2.0
-  published_at: '2026-10-20'
+  tag: 4.2.0-2
+  published_at: '2026-12-23'
 commit_history:
   2025-07: 4
   2025-10: 3
