@@ -11,9 +11,9 @@ platforms:
 - Python
 tags:
 - Vulnerability Management
-stargazers_count: 5437
+stargazers_count: 5439
 archived: false
-updated_at: '2026-12-24'
+updated_at: '2026-12-25'
 current_release:
   tag: 3.6.201
   published_at: '2026-12-24'
