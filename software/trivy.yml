@@ -12,9 +12,9 @@ platforms:
 - rpm
 tags:
 - Vulnerability Management
-stargazers_count: 41424
+stargazers_count: 41452
 archived: false
-updated_at: '2026-12-25'
+updated_at: '2026-12-28'
 current_release:
   tag: v0.77.0
   published_at: '2026-12-01'

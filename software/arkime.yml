@@ -13,9 +13,9 @@ platforms:
 tags:
 - Network Security Monitoring
 - IDS / IPS
-stargazers_count: 7624
+stargazers_count: 7626
 archived: false
-updated_at: '2026-12-26'
+updated_at: '2026-12-28'
 current_release:
   tag: v6.9.3
   published_at: '2026-12-10'
